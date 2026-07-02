@@ -1,3 +1,12 @@
+# SG notes
+
+```
+uv sync
+# the two following ones are necessary to use VS Code with the interpreter
+uv add --dev ipykernel
+uv add --dev pip
+```
+
 # CS336 Spring 2025 Assignment 1: Basics
 
 For a full description of the assignment, see the assignment handout at
